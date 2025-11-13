@@ -1,0 +1,26 @@
+// Primary
+
+$red: hsl(0, 78%, 62%);
+$cyan: hsl(180, 62%, 55%);
+$orange: hsl(34, 97%, 64%);
+$blue: hsl(212, 86%, 64%);
+
+// Neutral
+
+$white: hsl(0, 0%, 100%);
+$grey-100: hsl(212, 6%, 98%);
+$grey-300: hsl(180, 12%, 80%);
+$grey-400: hsl(212, 6%, 44%);
+$grey-500: hsl(234, 12%, 34%);
+
+// Font Family
+$font-family-primary: 'Poppins', sans-serif;
+
+// Font Weights
+$font-weight-light: 200;
+$font-weight-regular: 400;
+$font-weight-semibold: 600;
+
+// Font Sizes
+$font-size-body: 15px;
+$h1-font-size: clamp(1.4rem,1rem + 2vw,2.4rem);
