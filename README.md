@@ -20,7 +20,8 @@ Users should be able to:
 
 - Semantic HTML5 markup
 - SASS - `npm install -g sass`
-- Flexbox
+- CSS Grid
+- Flex box
 - Mobile-first workflow
 
 ## Author
